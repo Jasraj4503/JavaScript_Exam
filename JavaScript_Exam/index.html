@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page with CRUD Operations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <form class="col-lg-6 mx-auto my-5 shadow p-4" id="formData">
+        <h1 class="text-center">PRODUCT PAGE</h1>
+        <div class="mt-4">
+            <select id="category" class="form-select">
+                <option value="" disabled selected>Select Category</option>
+                <option value="Food">Food</option>
+                <option value="Traveling">Traveling</option>
+                <option value="Auto Mobile">Auto Mobile</option>
+            </select>
+        </div>
+        <div class="mt-4">
+            <input type="url" class="form-control" placeholder="Enter Image URL" id="imageUrl">
+        </div>
+        <div class="mt-4">
+            <input type="text" class="form-control" placeholder="Enter Title" id="title">
+        </div>
+        <div class="mt-4">
+            <input type="number" class="form-control" placeholder="Enter Price" id="price">
+        </div>
+        <div class="mt-4">
+            <button class="btn btn-info" id="submit">Submit</button>
+            <button class="btn btn-warning" id="update" style="display: none;">Update</button>
+        </div>
+    </form>
+
+    <div class="container">
+        <table class="table table-responsive shadow">
+            <thead class="table-dark m-4">
+                <tr>
+                    <th>Category</th>
+                    <th>Image</th>
+                    <th>Title</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody class="table-primary" id="tableData"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
